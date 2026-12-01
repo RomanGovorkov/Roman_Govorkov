@@ -160,3 +160,4 @@ while True:
     else:
         print("Vale valik!")
 
+
