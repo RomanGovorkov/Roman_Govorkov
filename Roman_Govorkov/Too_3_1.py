@@ -1,4 +1,18 @@
 
+while True:
+    print("\nTee valik: ")
+
+    print("1. naturaalarvud 100-st kuni 1000-ni.(13.)")
+    print("2. Leia arvude 100 kuni 200 summa, mis on 17-ga jaguvad.(22.)")
+    print("3. Kirjutage programm, mis väljastab veeruna read spetsialses vormis:(16.)")
+    print("4. Antud on naturaalarv N.Leia, mitu naturaalarvu, mis ei ületa N, ei jagu ühegagi arvudest 2, 3 või 5.(25.)")
+    print("5. Spongi Bob praeb kotlette 🍔")
+    print("0. välju")
+
+
+    valik=input("Vali tegevus: ")
+    if valik == "0":
+        break
 
 
 
@@ -111,22 +125,6 @@ for i in range(A, B + 1):
     if i % K == 0:
         print(i)
 
-
-#Iseseisev töö 5 ülesanned 
-while True:
-    print("\nTee valik: ")
-
-    print("1. naturaalarvud 100-st kuni 1000-ni.(13.)")
-    print("2. Leia arvude 100 kuni 200 summa, mis on 17-ga jaguvad.(22.)")
-    print("3. Kirjutage programm, mis väljastab veeruna read spetsialses vormis:(16.)")
-    print("4. Antud on naturaalarv N.Leia, mitu naturaalarvu, mis ei ületa N, ei jagu ühegagi arvudest 2, 3 või 5.(25.)")
-    print("5. Spongi Bob praeb kotlette 🍔")
-    print("0. välju")
-
-
-    valik=input("Vali tegevus: ")
-    if valik == "0":
-        break
 
 
     elif valik == "1":
