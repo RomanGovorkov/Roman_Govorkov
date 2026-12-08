@@ -1,7 +1,5 @@
-# Tase 1 · Lihtsad ülesanded
-# Üks loend ja tavalised loendi funktsioonid.
 
-# 1. Kordustega nimed 🔁
+# Ülesanne 1.1 Kordustega nimed 🔁
 # Antud on loend, kus nimed korduvad. Koosta programm, mis väljastab nimed ilma kordusteta.
 
 
@@ -12,28 +10,8 @@ for n in nimi:
         unikaalsed.append(n)
 print(unikaalsed)
 
-# 2. Vanused 🎂
-
-# Koosta vanuste loend ja leia:
-
-# suurim vanus,
-# väikseim vanus,
-# kogusumma,
-# keskmine.
-
-vanused = [16, 17, 15, 18, 20, 16]
-
-suurim = max(vanused)
-vaikseim = min(vanused)
-kogusumma = sum(vanused)
-keskmine = len(vanused)
-
-print("Suurim vanus:", suurim)
-print("Väikseim vanus:", vaikseim)
-print("Kogusumma:", kogusumma)
-print("Keskmine:", keskmine, )
                          
-# 3. Kasuta loendis olevaid arve ja joonista tärnidest diagramm. Näiteks loendi [18, 19, 32, 41, 52, 12] korral:
+# Ülesanne 1.3 Kasuta loendis olevaid arve ja joonista tärnidest diagramm. Näiteks loendi [18, 19, 32, 41, 52, 12] korral:
 
 # ******************
 # *******************
@@ -49,7 +27,7 @@ for arv in arvud:
     print("*" * arv)
 
 
-#  4. „Arvud“ 🤷‍♂️
+# Ülesanne 1.4 „Arvud“ 🤷‍♂️
 
 # Leia loendi suurim arv, jaga see loendi pikkusega ja pane tulemus suurima arvu asemele.
 
@@ -61,7 +39,7 @@ arvud[indeks] = suurim / len(arvud)
 
 print(arvud)
 
-#  6. Jah/Ei vastus 🎱
+# Ülesanne 1.6 Jah/Ei vastus 🎱
 
 # Koosta loend vastustega: „Jah, kindlasti!“, „Jah!“, „Võib-olla!“, „Ei!“.
 # Programm annab kasutaja küsimusele juhusliku vastuse. 
@@ -72,3 +50,18 @@ vastused = ["Jah, kindlasti!", "Jah!", "Võib-olla!", "Ei!"]
 kusimus = input("Esita oma küsimus: ")
 print(random.choice(vastused))
 
+
+
+# Ülesanne 2.12  Min ja max vahetamine 🔄
+# Genereeri 10 juhuslikku arvu. Vaheta loendis väikseim ja suurim arv omavahel.
+import random
+
+arvud = [random.randint(1, 100) for _ in range(10)]
+print("Enne:", arvud)
+
+min_i = arvud.index(min(arvud))
+max_i = arvud.index(max(arvud))
+
+arvud[min_i], arvud[max_i] = arvud[max_i], arvud[min_i]
+
+print("Pärast:", arvud)
