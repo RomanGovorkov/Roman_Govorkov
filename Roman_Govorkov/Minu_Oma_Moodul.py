@@ -1,4 +1,7 @@
 
+from math import pi
+import math
+
 def tervita(nimi: str):
     """
     Funktsioon tervitab kasutajat nime järgi.
@@ -30,18 +33,18 @@ def nelinurk(laius: float, kõrgus: float) -> float:
         P = 0
     return S, P
 
-def tervita_keelega(nimi: str, keel: str):
+def tervita_keelega(nimi: str, keel: str = "et"):
     """
-    Funktsioon tervitab kasutajat nime ja keelse järgi.
-    numu: srt, kasutaja nimi
-    keel: str, kasutaja eelistatud keel, vaikumisi "et" (eestikeel)
+    Funktsioon tervitab kasutajat nime ja keele järgi.
+    nimi: str, kasutaja nimi
+    keel: str, kasutaja eelistatud keel, vaikimisi "et" (eesti keel)
     """
-    if keel ==" et":
+    if keel == "et":
         print(f"Tere, {nimi}!")
     elif keel == "en":
-        print(f"Hello, {nimi}")
+        print(f"Hello, {nimi}!")
     elif keel == "ru":
-        print(f"Привет, {nimi}")
+        print(f"Привет, {nimi}!")
     else:
         print(f"Tere, {nimi}! (keel pole toetatud)")
 
@@ -79,3 +82,43 @@ def loenda(n: int):
         return
     print(n)
     loenda(n-1)
+
+#7.
+def circle(r: float):
+    """Tagastab ringi ümbermõõdu ja pindala kahe komakohaga."""
+    umbermoot = round(2 * math.pi * r, 2)
+    pindala = round(math.pi * r ** 2, 2)
+    return umbermoot, pindala
+
+
+#5.
+def min_max(numbers: list):
+    return min(numbers), max(numbers)
+
+#14.
+def factorial(n: int):
+    tulemus = 1
+    for i in range(1, n + 1):
+        tulemus *=i 
+    return tulemus
+
+
+#18.
+def grade(punktid: int):
+    if punktid < 0 or punktid > 100:
+        return
+    elif punktid >= 90:
+        return 5
+    elif punktid >= 75:
+        return 4
+    elif punktid >= 50:
+        return 3
+    else :
+        return 2
+
+#2.
+def square(a: float):
+    umbermoot = 4 * a
+    pindala = a ** 2
+    diagonaal = round(math.sqrt(2) * a, 2)
+    return umbermoot, pindala, diagonaal
